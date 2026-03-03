@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Registered Suitable Operators (RSOs)</title>
+
+  <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/@qld-gov-au/qgds-bootstrap5@2.1.10/dist/assets/css/qld.bootstrap.css">
+  <script defer
+    src="https://cdn.jsdelivr.net/npm/@qld-gov-au/qgds-bootstrap5@2.1.10/dist/assets/js/bootstrap.bundle.min.js"></script>
+  <script defer
+    src="https://cdn.jsdelivr.net/npm/@qld-gov-au/qgds-bootstrap5@2.1.10/dist/assets/js/qld.bootstrap.min.js"></script>
+</head>
+
+<body>
+  <main class="container py-4">
+    <h1>Registered Suitable Operators (RSOs)</h1>
+
+    <p>
+      <a id="xlsxLink" class="link-primary" href="#">
+        Download a list of all registered suitable operators (XLSX)
+      </a>
+    </p>
+
+    <div class="alert alert-warning" role="alert">
+      Enter one or more fields in the below search form.
+    </div>
+
+    <form id="searchForm" class="mt-3">
+      <div class="row g-3">
+        <div class="col-12 col-lg-6">
+          <label class="form-label" for="entity_type">Entity Type</label>
+          <select id="entity_type" class="form-select" multiple size="8"></select>
+          <div id="entityTypeErr" class="form-text text-danger d-none"></div>
+        </div>
+
+        <div class="col-12 col-lg-6">
+          <label class="form-label" for="holder">Customer Name</label>
+          <input id="holder" class="form-control" type="text" />
+
+          <label class="form-label mt-3" for="bus_number">Business Number</label>
+          <input id="bus_number" class="form-control" type="text" />
+        </div>
+
+        <div class="col-12 col-lg-6">
+          <label class="form-label" for="date_from">Registration Date From</label>
+          <input id="date_from" class="form-control" type="date" />
+        </div>
+
+        <div class="col-12 col-lg-6">
+          <label class="form-label" for="date_to">Registration Date To</label>
+          <input id="date_to" class="form-control" type="date" />
+        </div>
+
+        <div class="col-12 col-lg-6">
+          <label class="form-label" for="location">Registered Location</label>
+          <input id="location" class="form-control" type="text" placeholder="Suburb or Postcode" />
+        </div>
+
+        <div class="col-12">
+          <button id="searchBtn" class="btn btn-primary" type="submit">Search</button>          
+          <button class="btn btn-link" type="button" id="clearBtn">Clear all</button>
+        </div>
+      </div>
+    </form>
+  </main>
+
+  <script type="module" src="/search/rso.js"></script>
+</body>
+</html>

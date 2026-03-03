@@ -1,0 +1,2 @@
+<meta name="DCTERMS.identifier" scheme="DCTERMS.URI" content="https://apps.des.qld.gov.au<?php print (empty($_SERVER['REQUEST_URI'])) ? '' : str_replace('index.php','',addslashes(htmlspecialchars(strip_tags($_SERVER['REQUEST_URI'])))); ?>" />
+<link rel="canonical" href="https://apps.des.qld.gov.au<?php print (empty($_SERVER['REQUEST_URI'])) ? '' : str_replace('index.php','',addslashes(htmlspecialchars(strip_tags($_SERVER['REQUEST_URI'])))); ?>" />

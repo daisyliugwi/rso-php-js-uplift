@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Registered Suitable Operators (RSOs) | Queensland Government</title>
+
+  <!-- QGDS Bootstrap 5 -->
+  <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/@qld-gov-au/qgds-bootstrap5@2.1.10/dist/assets/css/qld.bootstrap.css">
+
+  <!-- Keep your existing styling to match the old site -->
+  <link rel="stylesheet" href="../assets/public-register.css">
+
+  <!-- If your badges/styles depend on other css from head-assets.php, include them too -->
+</head>
+
+<body data-qg-accessibility="true">
+  <div class="container-fluid qg-site-width">
+    <div id="qg-content">
+      <div id="qg-two-col-nav" class="row wide">
+
+        <div id="qg-primary-content" role="main">
+          <h1>Registered Suitable Operators (RSOs)</h1>
+
+          <div class="row">
+            <div class="col">
+              <p><a href="../" title="Return to the main page">&larr; Return to the main page</a></p>
+            </div>
+            <div class="col">
+              <p class="more text-right"><a href="../search/rso.html" title="Search again">Search again</a></p>
+            </div>
+          </div>
+
+          <div id="errorBox" class="alert alert-danger d-none" role="alert"></div>
+
+          <div id="loadingBox" class="alert alert-info" role="alert">
+            Loading RSO details...
+          </div>
+
+          <!-- Details -->
+          <div class="details d-none" id="detailsBlock">
+            <h2 id="detailsHeading"></h2>
+
+            <table class="table table-sm table-borderless">
+              <tbody id="detailsTableBody"></tbody>
+            </table>
+          </div>
+
+          <!-- Related EAs -->
+          <div class="details d-none" id="relatedEaBlock">
+            <h2>Related Environmental Authorities</h2>
+            <p>
+              The summary table of Environmental Authorities (EAs) below includes EAs that were current
+              from August 2021 onwards. EAs that were cancelled/surrendered prior to this date are not shown here.
+            </p>
+
+            <table class="table activity table-sm">
+              <thead>
+                <tr>
+                  <th scope="col">Reference</th>
+                  <th scope="col">Permit type</th>
+                  <th scope="col">Permit holder(s)</th>
+                  <th scope="col">Effective date</th>
+                  <th scope="col">Status</th>
+                </tr>
+              </thead>
+              <tbody id="relatedEaTbody"></tbody>
+            </table>
+          </div>
+
+          <div class="qg-content-footer"></div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/pages/rso.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8" /></head>
+<body>
+  <pre id="out">Loading...</pre>
+
+  <script type="module">
+    import { CONFIG } from "../js/config.js";
+    import { apiGet } from "../js/api.js";
+
+    const out = document.getElementById("out");
+    out.textContent = `ENV: ${CONFIG.env}\nAPI: ${CONFIG.apiBase}\n\nLoading entity types...`;
+
+    try {
+      const data = await apiGet("search-entitytype-rso");
+      out.textContent = `OK\n\n` + JSON.stringify(data, null, 2);
+    } catch (e) {
+      out.textContent = `ERROR\n\n${e.message}`;
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Search results for Registered Suitable Operators | Queensland Government</title>
+
+  <!-- QGDS Bootstrap 5 -->
+  <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/@qld-gov-au/qgds-bootstrap5@2.1.10/dist/assets/css/qld.bootstrap.css">
+
+  <!-- Your existing site CSS (keeps old look) -->
+  <link rel="stylesheet" href="../assets/public-register.css">
+
+  <!-- DataTables CSS -->
+  <link rel="stylesheet" href="../assets/js/datatables.min.css">
+</head>
+
+<body data-qg-accessibility="true">
+  <div class="container-fluid qg-site-width">
+    <div id="qg-content">
+      <div id="qg-two-col-nav" class="row wide">
+        <div id="qg-primary-content" role="main">
+          <h1>Search results for Registered Suitable Operators</h1>
+
+          <div class="row">
+            <div class="col">
+              <p><a href="../" title="Return to the main page">&larr; Return to the main page</a></p>
+            </div>
+            <div class="col">
+              <p class="more text-right"><a href="../search/rso.html" title="Search again">Search again</a></p>
+            </div>
+          </div>
+
+          <!-- Search summary -->
+          <section class="results" id="searchSummarySection" hidden>
+            <div class="controls">
+              <div class="summary">
+                Showing result(s) for:
+                <ul class="list-inline" id="searchSummaryList"></ul>
+              </div>
+            </div>
+          </section>
+
+          <!-- Timestamp -->
+          <section class="timestamp">
+            <div class="alert alert-info" role="alert">
+              Data last refreshed: <span id="refreshValue">Loading...</span>
+            </div>
+          </section>
+
+          <table id="results" class="data-table hover row-border" style="width:100%">
+            <thead>
+              <tr>
+                <th>Entity Type</th>
+                <th>Customer Name</th>
+                <th>Business Number</th>
+                <th class="dt-head-center">Registration Date</th>
+                <th class="dt-head-center">RSO Number</th>
+                <th class="dt-head-center">Registration Status</th>
+                <th>Location</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+<!-- jQuery core (required by DataTables) -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<!-- DataTables (use your local assets OR CDN, but keep consistent) -->
+<link rel="stylesheet" href="https://cdn.datatables.net/1.13.8/css/jquery.dataTables.min.css">
+<script src="/assets/js/datatables.min.js"></script>
+
+<!-- Export button deps (CDN is easiest to avoid your 404 paths) -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script src="https://cdn.datatables.net/buttons/2.4.2/js/dataTables.buttons.min.js"></script>
+<script src="https://cdn.datatables.net/buttons/2.4.2/js/buttons.html5.min.js"></script>
+
+<!-- Moment for date formatting (you already use moment()) -->
+<script src="/assets/js/moment.js"></script>
+
+<!-- Your results page logic -->
+<script type="module" src="/results/rso.js"></script>
+</body>
+</html>
